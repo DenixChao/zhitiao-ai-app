@@ -1,0 +1,65 @@
+{
+  "round1": [
+    {
+      "id": "d1-1",
+      "dimension": "情感基调",
+      "options": [
+        { "id": "opt-1-1", "text": "激昂澎湃", "description": "充满激情与力量" },
+        { "id": "opt-1-2", "text": "深沉内敛", "description": "内心深处的思考" },
+        { "id": "opt-1-3", "text": "温暖平和", "description": "温柔而坚定" }
+      ]
+    },
+    {
+      "id": "d1-2",
+      "dimension": "表达方式",
+      "options": [
+        { "id": "opt-2-1", "text": "直抒胸臆", "description": "直接表达内心情感" },
+        { "id": "opt-2-2", "text": "比喻象征", "description": "运用比喻和象征手法" },
+        { "id": "opt-2-3", "text": "叙事抒情", "description": "通过叙述表达情感" }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "id": "d2-1",
+      "dimension": "应用场景",
+      "options": [
+        { "id": "opt-3-1", "text": "议论文", "description": "用于论证观点" },
+        { "id": "opt-3-2", "text": "记叙文", "description": "用于叙述故事" },
+        { "id": "opt-3-3", "text": "散文", "description": "用于抒发感悟" }
+      ]
+    },
+    {
+      "id": "d2-2",
+      "dimension": "主要论点",
+      "options": [
+        { "id": "opt-4-1", "text": "个人成长", "description": "强调个人进步" },
+        { "id": "opt-4-2", "text": "社会责任", "description": "强调社会担当" },
+        { "id": "opt-4-3", "text": "文化传承", "description": "强调文化价值" },
+        { "id": "opt-4-4", "text": "创新发展", "description": "强调变革创新" }
+      ]
+    }
+  ],
+  "round3": [
+    {
+      "id": "d3-1",
+      "dimension": "结构方式",
+      "options": [
+        { "id": "opt-5-1", "text": "总分总", "description": "总-分-总结构" },
+        { "id": "opt-5-2", "text": "并列式", "description": "多个并列论点" },
+        { "id": "opt-5-3", "text": "递进式", "description": "层层深入论证" }
+      ]
+    },
+    {
+      "id": "d3-2",
+      "dimension": "修辞手法",
+      "options": [
+        { "id": "opt-6-1", "text": "排比", "description": "增强气势" },
+        { "id": "opt-6-2", "text": "对比", "description": "突出差异" },
+        { "id": "opt-6-3", "text": "引用", "description": "借用经典" },
+        { "id": "opt-6-4", "text": "比喻", "description": "生动形象" }
+      ]
+    }
+  ]
+}
+

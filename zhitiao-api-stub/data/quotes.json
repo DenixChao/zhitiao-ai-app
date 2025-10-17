@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "q001",
+    "content": "天行健，君子以自强不息。",
+    "author": "周易",
+    "dynasty": "先秦",
+    "source": "周易·乾卦·象传",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q002",
+    "content": "路漫漫其修远兮，吾将上下而求索。",
+    "author": "屈原",
+    "dynasty": "战国",
+    "source": "离骚",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q003",
+    "content": "宝剑锋从磨砺出，梅花香自苦寒来。",
+    "author": "警世贤文",
+    "dynasty": "明清",
+    "source": "警世贤文·勤奋篇",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q004",
+    "content": "纸上得来终觉浅，绝知此事要躬行。",
+    "author": "陆游",
+    "dynasty": "南宋",
+    "source": "冬夜读书示子聿",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q005",
+    "content": "不积跬步，无以至千里；不积小流，无以成江海。",
+    "author": "荀子",
+    "dynasty": "战国",
+    "source": "劝学",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q006",
+    "content": "博观而约取，厚积而薄发。",
+    "author": "苏轼",
+    "dynasty": "北宋",
+    "source": "稼说送张琥",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q007",
+    "content": "千磨万击还坚劲，任尔东西南北风。",
+    "author": "郑燮",
+    "dynasty": "清代",
+    "source": "竹石",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q008",
+    "content": "长风破浪会有时，直挂云帆济沧海。",
+    "author": "李白",
+    "dynasty": "唐代",
+    "source": "行路难",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q009",
+    "content": "古之立大事者，不惟有超世之才，亦必有坚忍不拔之志。",
+    "author": "苏轼",
+    "dynasty": "北宋",
+    "source": "晁错论",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q010",
+    "content": "业精于勤，荒于嬉；行成于思，毁于随。",
+    "author": "韩愈",
+    "dynasty": "唐代",
+    "source": "进学解",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q011",
+    "content": "书山有路勤为径，学海无涯苦作舟。",
+    "author": "韩愈",
+    "dynasty": "唐代",
+    "source": "增广贤文",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q012",
+    "content": "黑发不知勤学早，白首方悔读书迟。",
+    "author": "颜真卿",
+    "dynasty": "唐代",
+    "source": "劝学诗",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q013",
+    "content": "少壮不努力，老大徒伤悲。",
+    "author": "汉乐府",
+    "dynasty": "汉代",
+    "source": "长歌行",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q014",
+    "content": "读书破万卷，下笔如有神。",
+    "author": "杜甫",
+    "dynasty": "唐代",
+    "source": "奉赠韦左丞丈二十二韵",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q015",
+    "content": "锲而舍之，朽木不折；锲而不舍，金石可镂。",
+    "author": "荀子",
+    "dynasty": "战国",
+    "source": "劝学",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q016",
+    "content": "天将降大任于斯人也，必先苦其心志，劳其筋骨。",
+    "author": "孟子",
+    "dynasty": "战国",
+    "source": "孟子·告子下",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q017",
+    "content": "志不强者智不达，言不信者行不果。",
+    "author": "墨子",
+    "dynasty": "战国",
+    "source": "墨子·修身",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q018",
+    "content": "学而不思则罔，思而不学则殆。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·为政",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q019",
+    "content": "三人行，必有我师焉。择其善者而从之，其不善者而改之。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·述而",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q020",
+    "content": "穷且益坚，不坠青云之志。",
+    "author": "王勃",
+    "dynasty": "唐代",
+    "source": "滕王阁序",
+    "theme": "个人成长",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q021",
+    "content": "先天下之忧而忧，后天下之乐而乐。",
+    "author": "范仲淹",
+    "dynasty": "北宋",
+    "source": "岳阳楼记",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q022",
+    "content": "苟利国家生死以，岂因祸福避趋之。",
+    "author": "林则徐",
+    "dynasty": "清代",
+    "source": "赴戍登程口占示家人",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q023",
+    "content": "位卑未敢忘忧国，事定犹须待阖棺。",
+    "author": "陆游",
+    "dynasty": "南宋",
+    "source": "病起书怀",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q024",
+    "content": "人生自古谁无死，留取丹心照汗青。",
+    "author": "文天祥",
+    "dynasty": "南宋",
+    "source": "过零丁洋",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q025",
+    "content": "天下兴亡，匹夫有责。",
+    "author": "顾炎武",
+    "dynasty": "明末清初",
+    "source": "日知录",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q026",
+    "content": "捐躯赴国难，视死忽如归。",
+    "author": "曹植",
+    "dynasty": "三国",
+    "source": "白马篇",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q027",
+    "content": "僵卧孤村不自哀，尚思为国戍轮台。",
+    "author": "陆游",
+    "dynasty": "南宋",
+    "source": "十一月四日风雨大作",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q028",
+    "content": "王师北定中原日，家祭无忘告乃翁。",
+    "author": "陆游",
+    "dynasty": "南宋",
+    "source": "示儿",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q029",
+    "content": "但愿苍生俱饱暖，不辞辛苦出山林。",
+    "author": "于谦",
+    "dynasty": "明代",
+    "source": "咏煤炭",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q030",
+    "content": "些小吾曹州县吏，一枝一叶总关情。",
+    "author": "郑燮",
+    "dynasty": "清代",
+    "source": "潍县署中画竹呈年伯包大中丞括",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q031",
+    "content": "横眉冷对千夫指，俯首甘为孺子牛。",
+    "author": "鲁迅",
+    "dynasty": "现代",
+    "source": "自嘲",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q032",
+    "content": "寄意寒星荃不察，我以我血荐轩辕。",
+    "author": "鲁迅",
+    "dynasty": "现代",
+    "source": "自题小像",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q033",
+    "content": "粉身碎骨浑不怕，要留清白在人间。",
+    "author": "于谦",
+    "dynasty": "明代",
+    "source": "石灰吟",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q034",
+    "content": "人固有一死，或重于泰山，或轻于鸿毛。",
+    "author": "司马迁",
+    "dynasty": "西汉",
+    "source": "报任安书",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q035",
+    "content": "富贵不能淫，贫贱不能移，威武不能屈。",
+    "author": "孟子",
+    "dynasty": "战国",
+    "source": "孟子·滕文公下",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q036",
+    "content": "鞠躬尽瘁，死而后已。",
+    "author": "诸葛亮",
+    "dynasty": "三国",
+    "source": "后出师表",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q037",
+    "content": "春蚕到死丝方尽，蜡炬成灰泪始干。",
+    "author": "李商隐",
+    "dynasty": "唐代",
+    "source": "无题",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q038",
+    "content": "安得广厦千万间，大庇天下寒士俱欢颜。",
+    "author": "杜甫",
+    "dynasty": "唐代",
+    "source": "茅屋为秋风所破歌",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q039",
+    "content": "穷则独善其身，达则兼济天下。",
+    "author": "孟子",
+    "dynasty": "战国",
+    "source": "孟子·尽心上",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q040",
+    "content": "为天地立心，为生民立命，为往圣继绝学，为万世开太平。",
+    "author": "张载",
+    "dynasty": "北宋",
+    "source": "横渠四句",
+    "theme": "社会责任",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q041",
+    "content": "横看成岭侧成峰，远近高低各不同。",
+    "author": "苏轼",
+    "dynasty": "北宋",
+    "source": "题西林壁",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q042",
+    "content": "祸兮福之所倚，福兮祸之所伏。",
+    "author": "老子",
+    "dynasty": "春秋",
+    "source": "道德经",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q043",
+    "content": "吾生也有涯，而知也无涯。",
+    "author": "庄子",
+    "dynasty": "战国",
+    "source": "庄子·养生主",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q044",
+    "content": "士不可以不弘毅，任重而道远。",
+    "author": "曾子",
+    "dynasty": "春秋",
+    "source": "论语·泰伯",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q045",
+    "content": "知之为知之，不知为不知，是知也。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·为政",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q046",
+    "content": "君子坦荡荡，小人长戚戚。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·述而",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q047",
+    "content": "人不知而不愠，不亦君子乎。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·学而",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q048",
+    "content": "欲速则不达，见小利则大事不成。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·子路",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q049",
+    "content": "工欲善其事，必先利其器。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·卫灵公",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q050",
+    "content": "己所不欲，勿施于人。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·颜渊",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q051",
+    "content": "人无远虑，必有近忧。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·卫灵公",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q052",
+    "content": "知者不惑，仁者不忧，勇者不惧。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·子罕",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q053",
+    "content": "岁寒，然后知松柏之后凋也。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·子罕",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q054",
+    "content": "君子和而不同，小人同而不和。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·子路",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q055",
+    "content": "满招损，谦受益。",
+    "author": "尚书",
+    "dynasty": "先秦",
+    "source": "尚书·大禹谟",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q056",
+    "content": "知人者智，自知者明。胜人者有力，自胜者强。",
+    "author": "老子",
+    "dynasty": "春秋",
+    "source": "道德经",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q057",
+    "content": "千里之行，始于足下。",
+    "author": "老子",
+    "dynasty": "春秋",
+    "source": "道德经",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q058",
+    "content": "天下大事，必作于细；天下难事，必作于易。",
+    "author": "老子",
+    "dynasty": "春秋",
+    "source": "道德经",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q059",
+    "content": "合抱之木，生于毫末；九层之台，起于累土。",
+    "author": "老子",
+    "dynasty": "春秋",
+    "source": "道德经",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q060",
+    "content": "山不在高，有仙则名；水不在深，有龙则灵。",
+    "author": "刘禹锡",
+    "dynasty": "唐代",
+    "source": "陋室铭",
+    "theme": "人生智慧",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q061",
+    "content": "苟日新，日日新，又日新。",
+    "author": "商汤",
+    "dynasty": "商代",
+    "source": "礼记·大学",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q062",
+    "content": "沉舟侧畔千帆过，病树前头万木春。",
+    "author": "刘禹锡",
+    "dynasty": "唐代",
+    "source": "酬乐天扬州初逢席上见赠",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q063",
+    "content": "删繁就简三秋树，领异标新二月花。",
+    "author": "郑燮",
+    "dynasty": "清代",
+    "source": "题画诗",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q064",
+    "content": "问渠那得清如许？为有源头活水来。",
+    "author": "朱熹",
+    "dynasty": "南宋",
+    "source": "观书有感",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q065",
+    "content": "青山遮不住，毕竟东流去。",
+    "author": "辛弃疾",
+    "dynasty": "南宋",
+    "source": "菩萨蛮·书江西造口壁",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q066",
+    "content": "江山代有才人出，各领风骚数百年。",
+    "author": "赵翼",
+    "dynasty": "清代",
+    "source": "论诗五首",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q067",
+    "content": "我劝天公重抖擞，不拘一格降人才。",
+    "author": "龚自珍",
+    "dynasty": "清代",
+    "source": "己亥杂诗",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q068",
+    "content": "沧海横流，方显英雄本色。",
+    "author": "郭沫若",
+    "dynasty": "现代",
+    "source": "满江红·领袖颂",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q069",
+    "content": "长江后浪推前浪，世上新人赶旧人。",
+    "author": "增广贤文",
+    "dynasty": "明清",
+    "source": "增广贤文",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q070",
+    "content": "野火烧不尽，春风吹又生。",
+    "author": "白居易",
+    "dynasty": "唐代",
+    "source": "赋得古原草送别",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q071",
+    "content": "芳林新叶催陈叶，流水前波让后波。",
+    "author": "刘禹锡",
+    "dynasty": "唐代",
+    "source": "乐天见示伤微之敦诗晦叔三君子皆有深分因成是诗以寄",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q072",
+    "content": "会当凌绝顶，一览众山小。",
+    "author": "杜甫",
+    "dynasty": "唐代",
+    "source": "望岳",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q073",
+    "content": "不畏浮云遮望眼，只缘身在最高层。",
+    "author": "王安石",
+    "dynasty": "北宋",
+    "source": "登飞来峰",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q074",
+    "content": "欲穷千里目，更上一层楼。",
+    "author": "王之涣",
+    "dynasty": "唐代",
+    "source": "登鹳雀楼",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q075",
+    "content": "山重水复疑无路，柳暗花明又一村。",
+    "author": "陆游",
+    "dynasty": "南宋",
+    "source": "游山西村",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q076",
+    "content": "梅须逊雪三分白，雪却输梅一段香。",
+    "author": "卢梅坡",
+    "dynasty": "宋代",
+    "source": "雪梅",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q077",
+    "content": "海纳百川，有容乃大；壁立千仞，无欲则刚。",
+    "author": "林则徐",
+    "dynasty": "清代",
+    "source": "对联",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q078",
+    "content": "取其精华，去其糟粕。",
+    "author": "古语",
+    "dynasty": "古代",
+    "source": "古代成语",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q079",
+    "content": "推陈出新，革故鼎新。",
+    "author": "古语",
+    "dynasty": "古代",
+    "source": "古代成语",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q080",
+    "content": "穷则变，变则通，通则久。",
+    "author": "周易",
+    "dynasty": "先秦",
+    "source": "周易·系辞下",
+    "theme": "文化创新",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q081",
+    "content": "海内存知己，天涯若比邻。",
+    "author": "王勃",
+    "dynasty": "唐代",
+    "source": "送杜少府之任蜀州",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q082",
+    "content": "人生得一知己足矣，斯世当以同怀视之。",
+    "author": "鲁迅",
+    "dynasty": "现代",
+    "source": "题写给瞿秋白的对联",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q083",
+    "content": "落红不是无情物，化作春泥更护花。",
+    "author": "龚自珍",
+    "dynasty": "清代",
+    "source": "己亥杂诗",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q084",
+    "content": "莫愁前路无知己，天下谁人不识君。",
+    "author": "高适",
+    "dynasty": "唐代",
+    "source": "别董大",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q085",
+    "content": "桃李不言，下自成蹊。",
+    "author": "司马迁",
+    "dynasty": "西汉",
+    "source": "史记·李将军列传",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q086",
+    "content": "投我以桃，报之以李。",
+    "author": "诗经",
+    "dynasty": "先秦",
+    "source": "诗经·大雅·抑",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q087",
+    "content": "有朋自远方来，不亦乐乎。",
+    "author": "孔子",
+    "dynasty": "春秋",
+    "source": "论语·学而",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q088",
+    "content": "独学而无友，则孤陋而寡闻。",
+    "author": "礼记",
+    "dynasty": "先秦",
+    "source": "礼记·学记",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q089",
+    "content": "君子之交淡如水，小人之交甘若醴。",
+    "author": "庄子",
+    "dynasty": "战国",
+    "source": "庄子·山木",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q090",
+    "content": "相知无远近，万里尚为邻。",
+    "author": "张九龄",
+    "dynasty": "唐代",
+    "source": "送韦城李少府",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q091",
+    "content": "劝君更尽一杯酒，西出阳关无故人。",
+    "author": "王维",
+    "dynasty": "唐代",
+    "source": "送元二使安西",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q092",
+    "content": "桃花潭水深千尺，不及汪伦送我情。",
+    "author": "李白",
+    "dynasty": "唐代",
+    "source": "赠汪伦",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q093",
+    "content": "同是天涯沦落人，相逢何必曾相识。",
+    "author": "白居易",
+    "dynasty": "唐代",
+    "source": "琵琶行",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q094",
+    "content": "人生贵相知，何必金与钱。",
+    "author": "李白",
+    "dynasty": "唐代",
+    "source": "赠友人三首",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q095",
+    "content": "谁言寸草心，报得三春晖。",
+    "author": "孟郊",
+    "dynasty": "唐代",
+    "source": "游子吟",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q096",
+    "content": "慈母手中线，游子身上衣。",
+    "author": "孟郊",
+    "dynasty": "唐代",
+    "source": "游子吟",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q097",
+    "content": "烽火连三月，家书抵万金。",
+    "author": "杜甫",
+    "dynasty": "唐代",
+    "source": "春望",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q098",
+    "content": "但愿人长久，千里共婵娟。",
+    "author": "苏轼",
+    "dynasty": "北宋",
+    "source": "水调歌头·明月几时有",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q099",
+    "content": "举头望明月，低头思故乡。",
+    "author": "李白",
+    "dynasty": "唐代",
+    "source": "静夜思",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  },
+  {
+    "id": "q100",
+    "content": "露从今夜白，月是故乡明。",
+    "author": "杜甫",
+    "dynasty": "唐代",
+    "source": "月夜忆舍弟",
+    "theme": "情感人际",
+    "difficulty": "高中",
+    "grade": "high_school"
+  }
+]
+
