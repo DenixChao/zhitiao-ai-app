@@ -47,3 +47,7 @@ Icon
 *.temp
 .tmp/
 
+# Agent Skills (external repository)
+# Ignore the cloned skills repository but keep our README
+.agent/skills/
+
